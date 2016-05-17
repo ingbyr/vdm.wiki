@@ -1,5 +1,5 @@
-* Fix: stop the download thread at any time
+* Fix: Now can stop the download correctly
 * Add: Pause and resume a download
 * Add: Show the download speed
-* Add: Feedback bugs
-* Add: Check for updates
+* Add: A menu to feedback bugs
+* Add: A menu to check for updates
