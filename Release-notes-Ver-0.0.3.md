@@ -5,3 +5,7 @@
 **Updates**
 * Add: Select specified files to download
 * Add: Use qt creator to rewrite the project
+
+**Known bugs**
+* Bug: Can not download the baidu.com
+* Todo: Set the icon for every window
