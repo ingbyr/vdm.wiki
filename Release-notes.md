@@ -1,3 +1,12 @@
+# Ver 0.0.4
+| Version        |   Build Time      |    Download      | 
+| :-------------: |:-------------:| :-------------:|
+| 0.0.3 |2016-05-29|  [Windows](https://sourceforge.net/projects/gui-youget/files/windows/YouGet-0.0.4Win.exe/download)	/	[Linux](https://sourceforge.net/projects/gui-youget/files/Linux/YouGet-0.0.4Linux/download)| 
+
+**Updates**
+* Synchronize the you-get code (20160528-dev)to fix bilibili, Ku6, Tiwtter, QQ download problem.
+
+---
 # Ver 0.0.3
 | Version        |   Build Time      |    Download      | 
 | :-------------: |:-------------:| :-------------:|
