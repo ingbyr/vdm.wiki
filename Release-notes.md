@@ -1,7 +1,7 @@
 # Ver 0.0.3
-| Version        |   Download        |   Build Time     | 
+| Version        |   Build Time      |    Download      | 
 | :-------------: |:-------------:| :-------------:|
-| 0.0.3 | [Windows](https://sourceforge.net/projects/gui-youget/files/windows/YouGet-0.0.3Win.exe/download)	/	[Linux](https://sourceforge.net/projects/gui-youget/files/Linux/YouGet-0.0.3Linux/download)| 2016-05-21| 
+| 0.0.3 |2016-05-21|  [Windows](https://sourceforge.net/projects/gui-youget/files/windows/YouGet-0.0.3Win.exe/download)	/	[Linux](https://sourceforge.net/projects/gui-youget/files/Linux/YouGet-0.0.3Linux/download)| 
 
 **Updates**
 * Add: Select specified files to download
@@ -13,9 +13,9 @@
 
 ---
 # Ver 0.0.2
-| Version        | **Download**  |  Build Time | 
+| Version        | Build Time  | Download  | 
 | :-------------: |:-------------:| :-------------:|
-| 0.0.2 | [Windows](https://sourceforge.net/projects/gui-youget/files/windows/YouGet-0.0.2Win.exe/download)	/	[Linux](https://sourceforge.net/projects/gui-youget/files/Linux/YouGet-0.0.2Linux/download)| 2016-05-17| 
+| 0.0.2 | 2016-05-17|[Windows](https://sourceforge.net/projects/gui-youget/files/windows/YouGet-0.0.2Win.exe/download)	/	[Linux](https://sourceforge.net/projects/gui-youget/files/Linux/YouGet-0.0.2Linux/download)| 
 
 
 **Updates**
