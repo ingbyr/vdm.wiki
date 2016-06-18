@@ -5,7 +5,7 @@
 
 **Updates**
 * Fix the console problem (windows version)
-* Add more detailed error log
+* Add a more detailed error log
 
 ---
 # Ver 0.0.4
