@@ -1,3 +1,13 @@
+# Ver 0.0.5
+| Version        |   Build Time      |    Download      | 
+| :-------------: |:-------------:| :-------------:|
+| 0.0.5 |2016-06-18|  [Windows](https://sourceforge.net/projects/gui-youget/files/windows/YouGet-0.0.5Win.exe/download)	/	[Linux](https://sourceforge.net/projects/gui-youget/files/Linux/YouGet-0.0.5Linux/download)| 
+
+**Updates**
+* Fix the console problem (windows version)
+* Add more detailed error log
+
+---
 # Ver 0.0.4
 | Version        |   Build Time      |    Download      | 
 | :-------------: |:-------------:| :-------------:|
